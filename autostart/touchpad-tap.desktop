@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Touchpad Tap Fix
+Exec=/home/rex/muse-home/scripts/touchpad-fix.sh
+X-GNOME-Autostart-enabled=true
